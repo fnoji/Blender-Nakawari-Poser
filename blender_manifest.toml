@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "nakawari_poser"
+version = "0.1.0"
+name = "Nakawari Poser"
+tagline = "AI image pose estimation & Kimodo inbetweening for Rigify"
+maintainer = "fnoji"
+website = "https://github.com/fnoji/Blender-Nakawari-Poser"
+type = "add-on"
+platforms = ["windows-x64"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read reference images and manage local AI models and venv"
+network = "Download AI models and Python dependencies during setup"
